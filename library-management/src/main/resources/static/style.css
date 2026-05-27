@@ -1,0 +1,16 @@
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+.navbar {
+    border-radius: 0 0 12px 12px;
+}
+
+.table th, .table td {
+    vertical-align: middle;
+}
